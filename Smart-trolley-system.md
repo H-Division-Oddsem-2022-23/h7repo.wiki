@@ -13,8 +13,10 @@ Need statement : In the mind of the modern customer, technologies like smart che
 |8|What other features are you expecting in the application of smart trolley?|Self sanitisation|Fuction|
 |9|Should the trolley have recharge batteries?|Yes|Objective|
 |10|Should the trolley have operational time?|15 minutes|Contraint|
-1.2   Basic survey and requirements :
+
+1.2   Basic survey and requirements 
 |SL NO|Observation from surveys|Requirements|
+|-----|------------------------|------------|
 |1|Weight of the trolley|It should be easy to carry and transportable|
 |2|Operational time|The trolley should work fine for at least 30 minutes|
 |3|Cost|Machine should be built with minimum budget|
