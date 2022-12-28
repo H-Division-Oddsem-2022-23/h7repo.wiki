@@ -30,4 +30,15 @@ Need statement : In the mind of the modern customer, technologies like smart che
 |03|Trolley should be portable|
 |04|Trolley should be hygienic|
   
+Problem definition version 1.1:
+Design a smart trolley system, which is automatic and able to do accurate and hygiene process,
+It should be portable and user friendly.
 
+1.4 Identify constraints:
+ |Sl.No|Constraints|
+ |-----|-----------|
+ |01|Trolley should be less weighted|
+ |02|Dimensions 3ft*2ft*4ft|
+ |03|Trolley should hold at least 12 kg's of weight|
+ |04|Cost of the trolley should be within Rs. 4000|
+ |05|The trolley should have operational time of 15 minutes| 
