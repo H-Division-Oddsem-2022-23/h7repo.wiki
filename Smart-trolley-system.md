@@ -12,7 +12,7 @@ Need statement : In the mind of the modern customer, technologies like smart che
 |7|How much the trolley can cost?|Less than 4000|Contraint|
 |8|What other features are you expecting in the application of smart trolley?|Self sanitisation|Fuction|
 |9|Should the trolley have recharge batteries?|Yes|Objective|
-|10|Should the trolley have operational time?|15 minutes|Contraint|
+|10|Should the trolley have operational time?|30 minutes|Contraint|
 
 1.2   Basic survey and requirements 
 |SL NO|Observation from surveys|Requirements|
@@ -38,7 +38,33 @@ It should be portable and user friendly.
  |Sl.No|Constraints|
  |-----|-----------|
  |01|Trolley should be less weighted|
- |02|Dimensions 3ft*2ft*4ft|
+ |02|Dimensions 3ft * 2ft * 4ft|
  |03|Trolley should hold at least 12 kg's of weight|
- |04|Cost of the trolley should be within Rs. 4000|
- |05|The trolley should have operational time of 15 minutes| 
+ |04|Cost of the trolley should be within RS. 4000|
+ |05|The trolley should have operational time of 30 minutes|
+
+Problem definition version 1.2:  
+ Design a smart trolley system which is able to do accurate and hygienic process,it should be portable and user friendly.Trolley must not exceed the 
+ volume of ________,should be operational for at least 30 minutes at an average speed of _________ with the maximum load carrying potential of 10-12 kgs.
+ It should be app controlled up to 20 meter boundary radius,alert buzzer should beep for 30 seconds,budget to build should not exceed RS.4000.
+
+1.5 Establish Functions:
+ |Sl.No|Functions|
+ |-----|---------|
+ |01|Automatic line tracking motion|
+ |02|App control through bluetooth|
+ |03|Display the essential information on LCD|
+ |04|Beep the buzzer if exceeds the boundary radius|
+ |05|Notify the owner if something unusual happens|
+ |06|Detect the obstacles|
+ |07|Trolley should indicate or notify once the work is done|
+
+ Problem definition version 1.3:
+ Design a smart trolley system which is able to do accurate and hygienic process,it should be portable and user friendly.Trolley must not exceed the 
+ volume of ________ , should be operational for at least 30 minutes continuously at an average speed of ________ with the maximum load carrying potential 
+ of 10-12 kgs.It should be app controlled up to 20 meter boundary radius, alert buzzer should beep for 30 seconds, budget to build should not exceed 
+ RS.4000. The essential information is displayed on LCD,and once the task is completed or if any technical issues found in trolley then it should notify 
+ the owner. 
+ 
+
+
