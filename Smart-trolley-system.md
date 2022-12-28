@@ -31,6 +31,7 @@ Need statement : In the mind of the modern customer, technologies like smart che
 |04|Trolley should be hygienic|
   
 Problem definition version 1.1:
+
 Design a smart trolley system, which is automatic and able to do accurate and hygiene process,
 It should be portable and user friendly.
 
@@ -43,12 +44,14 @@ It should be portable and user friendly.
  |04|Cost of the trolley should be within RS. 4000|
  |05|The trolley should have operational time of 30 minutes|
 
-Problem definition version 1.2:  
+Problem definition version 1.2:
+  
  Design a smart trolley system which is able to do accurate and hygienic process,it should be portable and user friendly.Trolley must not exceed the 
  volume of ________,should be operational for at least 30 minutes at an average speed of _________ with the maximum load carrying potential of 10-12 kgs.
  It should be app controlled up to 20 meter boundary radius,alert buzzer should beep for 30 seconds,budget to build should not exceed RS.4000.
 
 1.5 Establish Functions:
+
  |Sl.No|Functions|
  |-----|---------|
  |01|Automatic line tracking motion|
@@ -60,6 +63,7 @@ Problem definition version 1.2:
  |07|Trolley should indicate or notify once the work is done|
 
  Problem definition version 1.3:
+
  Design a smart trolley system which is able to do accurate and hygienic process,it should be portable and user friendly.Trolley must not exceed the 
  volume of ________ , should be operational for at least 30 minutes continuously at an average speed of ________ with the maximum load carrying potential 
  of 10-12 kgs.It should be app controlled up to 20 meter boundary radius, alert buzzer should beep for 30 seconds, budget to build should not exceed 
