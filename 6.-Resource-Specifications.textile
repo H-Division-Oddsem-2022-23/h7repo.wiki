@@ -111,29 +111,6 @@ Power watt = Voltage*current
 
                        
 
-Total mass of smart trolley:
-Total mass=mass of the base plate + mass of the side plate 1 + mass of the side plate 2 + mass of the front plate + mass of the back plate + mass of the top plate + mass of 4 motors 
-  =0.258+0.0018+0.0108+0.0108+0.258+1.2
-  =1.77 kg
-* Force
-F=mgu
-=1.77*9.8*0.4
-=6.93 kgm/s^2
 
-* Force in newton=6.93*9.806=67.95 N
-* Torque=Force * Radius of wheel
-        =67.95*3.5*10^-2
-         =2.37 Nm
-* Considering safety factor
-     =2.37*1.5=3.5 kgcm
 
-* Coresponding each motor rpm = 60 rpm
 
-* Power Calculation:
-Arduino voltage : 5 v
-Current=200 mA *4
-       =800 mA
-
-Power = Voltage * current
-      =5(800)10^-3
-       = 4 Wt
