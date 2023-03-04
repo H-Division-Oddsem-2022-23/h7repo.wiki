@@ -1,4 +1,4 @@
-Given
+**Given
 1.Diameter of the wheel=7cm
 2.Radius of the wheel=3.5cm
 3.Density of the acryllic sheet=1.5cm^3
