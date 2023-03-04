@@ -1,9 +1,9 @@
-**Given
-1.Diameter of the wheel=7cm
-2.Radius of the wheel=3.5cm
-3.Density of the acryllic sheet=1.5cm^3
-4.Density of the foam sheet=0.048g/cm^3
-5.Mass of the motor=0.3g
+ ## Given
+         1.Diameter of the wheel=7cm
+         2.Radius of the wheel=3.5cm
+         3.Density of the acryllic sheet=1.5cm^3
+         4.Density of the foam sheet=0.048g/cm^3
+         5.Mass of the motor=0.3g
 
 * Volume Calculation
 *  Base plate l=25cm
