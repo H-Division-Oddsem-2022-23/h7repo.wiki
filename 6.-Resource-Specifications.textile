@@ -41,55 +41,56 @@
 * volume of the back plate v=l*b*t
                          =15*20*0.5
                          =150 cm^3
-Mass calculation
-mass of the base part = Density *volume
+* Mass calculation
+* mass of the base part = Density *volume
                       =1.15*250
                       =287.5 gm
                       =0.2875 kg
-Mass of the top part = Density *volome
+* Mass of the top part = Density *volome
                      =1.15*250
                      = 287.5 gm
                      =0.2875 kg
-Mass of the side part 1 = Density*volume
+* Mass of the side part 1 = Density*volume
                       =0.048*187
                       =8.9 gm
                       =0.0089 kg
-Mass of the side part 2 = Density*volume
+* Mass of the side part 2 = Density*volume
                       =0.048*187
                       =8.9 gm
                       =0.0089 kg 
-Mass of the fornt part = Density*volume
+* Mass of the fornt part = Density*volume
                        =0.048*150
                        = 7.2gm
                        =0.0072 kg
-Mass of the back part = Density*volume
+* Mass of the back part = Density*volume
                        =0.048*150
                        = 7.2gm
                        =0.0072 kg
-Mass of the trolley
-Total mass = Base part + Top part + Side part 1 + Side part 2 + Fornt part + Back part + Mass of 4 motors + Mass of 4 wheels 
+* Mass of the trolley
+* Total mass = Base part + Top part + Side part 1 + Side part 2 + Fornt part + Back part + Mass of 4 motors + Mass of 4 wheels 
            = 0.2875 + 0.2875 + 0.0089 + 0.0089 + 0.0072 + 0.0072 + 1.2 + 0.4
            = 1.80 kg
-Force calculation
+* Force calculation
    F=m*u*g
     =1.8*0.4*9.8
     =7.05 kgm/s^2
-Force in newton
+* Force in newton
   F=7.05*9.806
    =69.13 N
-Torque calculation
+* Torque calculation
   T= F*R
    = 69.13*3.5*10^-2
    = 2.41 Nm
-Considering safety factor = 2.41*1.5
+* Considering safety factor = 2.41*1.5
                           = 3.615 kgcm
-Correspounding each motor rpm = 60 rpm
-Power calculation
+* Correspounding each motor rpm = 60 rpm
+
+* Power calculation
 Arduino voltage : 5v
 Current = DC motor(*4)
         = 200 mA*(4)
         = 800 mA
-Power watt = Voltage*current
+* Power watt = Voltage*current
            = 5*800*10^-3
             =4 wt
 
